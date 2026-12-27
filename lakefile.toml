@@ -1,0 +1,11 @@
+name = "stability"
+version = "0.1.0"
+defaultTargets = ["Stability"]
+
+[[require]]
+name = "deciding-stability-in-the-plane"
+git = "https://github.com/j49liu/deciding-stability-in-the-plane.git"
+rev = "91f47b555e5e02db4c31f6ce9fd7b3430e2ff73f"
+
+[[lean_lib]]
+name = "Stability"
