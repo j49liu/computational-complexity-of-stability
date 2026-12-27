@@ -1,6 +1,10 @@
 # The computational complexity of stability for polynomial and analytic differential equations in four or more dimensions
 
-This Lean 4 project accompanies Jun Liu's paper (manuscript revision `b6faf5a`). The [theorem guide](THEOREMS.md) matches all 42 numbered results with checked Lean statements. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order.
+Lean 4 formalization of Jun Liu’s paper *The computational complexity of stability for polynomial and analytic differential equations in four or more dimensions*,
+[Hexagon 2612.09695v1](https://hexagonmath.org/abs/2612.09695) (December 2026).
+[Read the paper (PDF)](paper/computational-complexity-of-stability-2612.09695v1.pdf).
+
+The [theorem guide](THEOREMS.md) links each result to its checked Lean statement. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order. The paper cites [revision `b92d2c7`](https://github.com/j49liu/computational-complexity-of-stability/tree/b92d2c7db60faefda041231b55e9e31b7299ee03).
 
 ## What Lean proves
 
