@@ -20,10 +20,10 @@ def check_paper_imports():
         extra = sorted(set(imports) - expected)
         raise ValueError(f"Paper imports differ. Missing {missing}, extra {extra}, or duplicates")
     sections = [f"Section{i:02}" for i in range(1, 13)]
-    sections.extend(["AppendixA", "AppendixB", "AppendixC"])
+    sections.extend(["AppendixA", "AppendixB", "AppendixC", "AppendixD"])
     order = [name.split(".")[1] for name in imports]
     if list(dict.fromkeys(order)) != sections or order != sorted(order, key=sections.index):
-        raise ValueError("Expected the twelve sections followed by Appendices A, B and C")
+        raise ValueError("Expected the twelve sections followed by Appendices A through D")
     print(f"All {len(files)} paper files are listed in manuscript order.", flush=True)
 
 

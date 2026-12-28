@@ -4,7 +4,7 @@ Lean 4 formalization of Jun Liu’s paper *The computational complexity of stabi
 [Hexagon 2612.09695v1](https://hexagonmath.org/abs/2612.09695) (December 2026).
 [Read the paper (PDF)](paper/computational-complexity-of-stability-2612.09695v1.pdf).
 
-The [theorem guide](THEOREMS.md) links each result to its checked Lean statement. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order. The paper cites [revision `b92d2c7`](https://github.com/j49liu/computational-complexity-of-stability/tree/b92d2c7db60faefda041231b55e9e31b7299ee03).
+The current development includes the isolated-equilibrium results in the revised manuscript. The linked PDF is the first version, which cites [revision `b92d2c7`](https://github.com/j49liu/computational-complexity-of-stability/tree/b92d2c7db60faefda041231b55e9e31b7299ee03). The [theorem guide](THEOREMS.md) links each result to its checked Lean statement. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order.
 
 ## What Lean proves
 
@@ -18,9 +18,15 @@ The [theorem guide](THEOREMS.md) links each result to its checked Lean statement
 
 The polynomial row also holds at every sufficiently large fixed exact degree. One threshold works in all these dimensions. Theorem 8.1 and Corollary 10.2 cover every exact degree $d\ge2$ in sufficiently large fixed dimensions.
 
+[The strengthened Theorem 1.1](Stability/Section01/IsolatedResults.lean) gives all three classifications for polynomial lists and entire Taylor programs under the same restrictions. Zero is the only equilibrium, all solutions exist for all forward time, and the forward images of each bounded set have bounded union. The entire fields may also be globally Lipschitz and nonpolynomial. [Appendix D](Stability/AppendixD/Rotations.lean) supplies the four-dimensional LS reduction.
+
 [Theorem 4.1](Stability/Section01/Results.lean) gives a single primitive-recursive map. Its field is LAS exactly when $W_e$ is cofinite and GAS exactly when $W_e=\mathbb N$. For any fixed $K>1$ and order $k$, the origin is the unique equilibrium, the $k$-jet vanishes and all forward solutions satisfy $|\Phi_t(x)|\le K|x|$. The threshold may depend on $K$ and $k$. [The Taylor family](Stability/Section01/Simultaneous.lean) realizes both tests on one nonpolynomial globally Lipschitz field per input. [Corollary 11.1](Stability/Section01/Results.lean) gives the classifications with strict componentwise tail bounds.
 
 [Theorem 7.3](Stability/Section01/Results.lean) uses a common threshold for exact homogeneous degrees in all dimensions at least four. LS is $\Sigma^0_2$-complete for either parity, even with nonisolated zeros. Every nonzero initial point in the reduction has a complete trajectory in its own annulus away from zero. For odd degrees at or above the threshold, LAS and GAS are $\Sigma^0_1$-complete. The negative examples in the attraction reduction have finite escape.
+
+[Theorem 7.4](Stability/Section07/IsolatedClassification.lean) treats isolated zeros of homogeneous fields. At every positive even degree the origin is unstable. At sufficiently high odd degrees, LS remains $\Sigma^0_2$-complete in each fixed dimension at least four. Every trajectory in the reduction is bounded forward in time. Almost every trajectory converges to zero, yet every neighborhood of zero contains a nonconstant periodic orbit.
+
+[Corollary 10.4](Stability/Section10/IsolatedCorollary.lean) retains uniqueness of the equilibrium in sufficiently large fixed dimensions at every exact degree from two for general polynomial LS and every odd degree from three for homogeneous LS.
 
 ## How the construction works
 
@@ -30,7 +36,7 @@ The polynomial row also holds at every sufficiently large fixed exact degree. On
 
 ## Other results
 
-[`Stability.lyapunov_stability`](Stability/Section03/LSTheorem.lean) proves **Theorem 3.1** for the sparse polynomial and entire Taylor decoders. LS is $\Pi^0_3$-complete in every physical dimension at least four. For each jet order $k$, one degree threshold works in all these dimensions. Both answers of the reduction have zero $k$-jet, forward existence and bounded forward images of bounded sets. The Taylor reduction can also require a nonpolynomial, bounded, globally Lipschitz field.
+[`Stability.Isolation.theorem_3_1`](Stability/Section01/IsolatedResults.lean) proves **Theorem 3.1** for the sparse polynomial and entire Taylor decoders. LS is $\Pi^0_3$-complete in every physical dimension at least four. For each jet order $k$, one degree threshold works in all these dimensions. Both answers of the reduction have zero $k$-jet, forward existence and bounded forward images of bounded sets. The Taylor reduction can also require a nonpolynomial, bounded, globally Lipschitz field. The [first construction](Stability/Section03/LSTheorem.lean) allows other equilibria.
 
 [`WindowCode.lemma_4_2`](Stability/AppendixA/WindowTheorem.lean) proves **Lemma 4.2** for one fixed finite reversible two-stack graph. It validates the input on every complete epoch, writes both displays, and moves the tape window between epochs. Every missing input admits a bi-infinite execution with at most $C_0(T+1)^2$ edges per epoch, including the idle success edge.
 

@@ -52,6 +52,15 @@ import Stability
 #print axioms Stability.PowerPadding.orbit_bound_iff
 #print axioms Stability.PowerPadding.local_from_four
 
+#print axioms Stability.Isolation.OnlyZero.odd
+#print axioms Stability.Isolation.theorem_1_1
+#print axioms Stability.Isolation.theorem_3_1
+#print axioms Stability.Isolation.corollary_11_1
+#print axioms Stability.Isolation.OnlyZero.damp
+#print axioms Stability.Isolation.Family.orbits
+#print axioms Stability.Isolation.Family.entire
+#print axioms Stability.Isolation.higher_of_four
+
 -- 2. Upper bounds and index sets
 #print axioms Stability.StrictTaylor.from_local
 #print axioms Stability.StrictTaylor.to_local
@@ -1024,6 +1033,15 @@ import Stability
 #print axioms Stability.OddFlow.las
 #print axioms Stability.OddFlow.gas
 
+#print axioms Stability.EvenLS.outward_of_finite
+#print axioms Stability.Homogeneous.escapes_of_even
+#print axioms Stability.Homogeneous.not_ls_even
+#print axioms Stability.Poly.homogeneous_even_not_ls
+
+#print axioms Stability.Isolation.OddFamily.complete_with_orbits
+#print axioms Stability.Isolation.odd_higher_of_four
+#print axioms Stability.Isolation.theorem_7_4
+
 -- 8. Uniform estimates and homogeneity
 #print axioms Stability.Uniform.homogeneous_ls
 #print axioms Stability.Uniform.Tensor.BaseFlow.source
@@ -1141,6 +1159,8 @@ import Stability
 #print axioms Stability.Uniform.select_phase
 #print axioms Stability.Poly.homogeneous_even
 #print axioms Stability.Poly.homogeneous_attraction_upper
+
+#print axioms Stability.Uniform.isolated_homogeneous_ls
 
 -- 9. Reward and attraction
 #print axioms Stability.Reward.Angular.weight_le
@@ -1404,6 +1424,13 @@ import Stability
 #print axioms Stability.Tracking.Centered.gas_iff
 #print axioms Stability.Tracking.Centered.bounded
 #print axioms Stability.Tracking.Centered.gas_of_growth
+
+#print axioms Stability.Isolation.moment
+#print axioms Stability.Isolation.pad
+#print axioms Stability.Isolation.all_degrees_of_flat
+#print axioms Stability.Isolation.Family.all_degrees
+#print axioms Stability.Isolation.isolated_polynomial_ls
+#print axioms Stability.corollary_10_4
 
 -- 11. Nonpolynomial fields and the endpoint
 #print axioms Stability.StrictTaylor.simultaneous
@@ -1819,6 +1846,45 @@ import Stability
 #print axioms Stability.Turns.noninteger_frequency
 #print axioms Stability.Turns.noninteger_exclusion
 
+-- D. Lyapunov stability with no other equilibrium
+#print axioms Stability.Isolation.Passage.Step.drop
+#print axioms Stability.Isolation.Passage.Step.trap
+#print axioms Stability.Isolation.Passage.cumulative
+#print axioms Stability.Isolation.Passage.decay
+#print axioms Stability.Isolation.Passage.segment
+
+#print axioms Stability.Isolation.Arithmetic.tests
+#print axioms Stability.Isolation.Arithmetic.Spectral.coded
+#print axioms Stability.Isolation.Geometry.Model.only_zero
+#print axioms Stability.Isolation.Geometry.Model.periodic_near
+#print axioms Stability.Isolation.Geometry.Model.long_time_of_interior
+#print axioms Stability.Isolation.Passage.hom_excursion
+#print axioms Stability.Isolation.Passage.general
+#print axioms Stability.Isolation.Passage.homogeneous
+#print axioms Stability.Isolation.ClockTime.Interval.freeze
+#print axioms Stability.Isolation.ClockTime.Phase.step
+#print axioms Stability.Isolation.ClockTime.Phase.homogeneous
+#print axioms Stability.Isolation.ClockTime.Radial.turn
+#print axioms Stability.Isolation.Clock.Schedule.integral_error
+#print axioms Stability.Isolation.Clock.million_close
+#print axioms Stability.Isolation.Clock.common_arc_moment
+#print axioms Stability.Isolation.Offsets.plans
+#print axioms Stability.Isolation.Offsets.Plan.prescribed
+#print axioms Stability.Isolation.Offsets.Plan.choose_clock
+#print axioms Stability.Isolation.Offsets.Plan.Choice.step
+#print axioms Stability.Isolation.Compiler.rows
+#print axioms Stability.Isolation.Compiler.Rows.valid
+#print axioms Stability.Isolation.Compiler.Rows.loss
+#print axioms Stability.Isolation.Compiler.Rows.stops
+#print axioms Stability.Isolation.Compiler.Rows.general_input
+#print axioms Stability.Isolation.Compiler.Rows.hom_arcs
+#print axioms Stability.Isolation.Physical.GeneralInput.arcs
+#print axioms Stability.Isolation.Physical.Revolutions.solution
+#print axioms Stability.Isolation.Physical.Revolutions.trace
+#print axioms Stability.Isolation.general_four
+#print axioms Stability.Isolation.homogeneous_four
+#print axioms Stability.Isolation.proposition_D_1
+
 -- Show central conclusions and any remaining hypotheses.
 #check Stability.lyapunov_stability
 #check Stability.four_local
@@ -1954,3 +2020,14 @@ run_cmd do
 #check Stability.StrictTaylor.simultaneous
 #check Stability.Certificates.polynomial_local_misses_global
 #check Stability.Logical.TapeMachine.lemma_A_2
+#check Stability.corollary_10_4
+#check Stability.Homogeneous.not_ls_even
+#check Stability.Isolation.higher_of_four
+#check Stability.Isolation.Arithmetic.tests
+#check Stability.Isolation.Passage.general
+#check Stability.Isolation.Passage.homogeneous
+#check Stability.Isolation.proposition_D_1
+#check Stability.Isolation.theorem_3_1
+#check Stability.Isolation.theorem_7_4
+#check Stability.Isolation.theorem_1_1
+#check Stability.Isolation.corollary_11_1
