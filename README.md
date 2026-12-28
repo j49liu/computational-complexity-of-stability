@@ -1,10 +1,12 @@
 # The computational complexity of stability for polynomial and analytic differential equations in four or more dimensions
 
 Lean 4 formalization of Jun Liu’s paper *The computational complexity of stability for polynomial and analytic differential equations in four or more dimensions*,
-[Hexagon 2612.09695v1](https://hexagonmath.org/abs/2612.09695) (December 2026).
-[Read the paper (PDF)](paper/computational-complexity-of-stability-2612.09695v1.pdf).
+[Hexagon 2612.09695v2](https://hexagonmath.org/abs/2612.09695) (December 2026).
+[Read version 2 (PDF)](paper/computational-complexity-of-stability-2612.09695v2.pdf).
 
-The current development includes the isolated-equilibrium results in the revised manuscript. The linked PDF is the first version, which cites [revision `b92d2c7`](https://github.com/j49liu/computational-complexity-of-stability/tree/b92d2c7db60faefda041231b55e9e31b7299ee03). The [theorem guide](THEOREMS.md) links each result to its checked Lean statement. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order.
+Version 2 adds Lyapunov stability results for isolated equilibria. The [complete Lean 4 proofs](https://github.com/j49liu/computational-complexity-of-stability/tree/6f94b6ba84659d70df4679f1092eb9c4ae91a8e1) include both constructions in Appendix D. The [theorem guide](THEOREMS.md) links each result to its checked Lean statement. [Paper.lean](Stability/Paper.lean) lists the modules in manuscript order.
+
+[Version 1 (PDF)](paper/computational-complexity-of-stability-2612.09695v1.pdf) cites [proof revision `b92d2c7`](https://github.com/j49liu/computational-complexity-of-stability/tree/b92d2c7db60faefda041231b55e9e31b7299ee03).
 
 ## What Lean proves
 
